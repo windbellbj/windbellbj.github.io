@@ -1,0 +1,46 @@
+{
+  "blog_figures": [
+    {
+      "type": "mermaid",
+      "anchor": "工作原理",
+      "caption": "REA 与 Agent 的证据链",
+      "mermaid": "flowchart TD\nA[向 Agent 提出具体问题] --> B[Agent 通过 MCP 调用 REA]\nB --> C[REA 检查本地目标并追踪代码]\nC --> D[返回代码、引用与未知项]\nD --> E[Agent 解释、实现并测试]"
+    },
+    {
+      "type": "card",
+      "anchor": "能分析什么",
+      "caption": "REA 覆盖的目标类型",
+      "card": {
+        "heading": "可分析的目标",
+        "points": [
+          "原生二进制：依赖 Hopper、Ghidra、IDA 或 Kuna",
+          "JavaScript / Electron：可分析解包目录或 ASAR",
+          "NET 程序集：静态检查，无需原生引擎",
+          "网站、Android 应用、固件与录制的运行时活动"
+        ]
+      }
+    }
+  ],
+  "code_blocks": [],
+  "xhs": {
+    "product": "REA（Reverse Engin…",
+    "one_liner": "面向编码 Agent 的逆向工程工具包，让 AI 在无源码下检查目标并给出带证据的结论。",
+    "figures": [
+      {
+        "type": "mermaid",
+        "heading": "REA 工作原理",
+        "mermaid": "flowchart TD\nA[提出具体问题] --> B[Agent 通过 MCP 调用 REA]\nB --> C[REA 检查本地目标并追踪代码]\nC --> D[返回代码、引用与未知项]\nD --> E[Agent 解释、实现并测试]"
+      },
+      {
+        "type": "card",
+        "heading": "安装与确认要点",
+        "points": [
+          "在目标项目之外的可信目录执行 setup",
+          "审阅并批准安装计划后重启 Agent",
+          "用 rea --help 验证全局 CLI",
+          "会话中能看到 REA 工具即接入成功"
+        ]
+      }
+    ]
+  }
+}

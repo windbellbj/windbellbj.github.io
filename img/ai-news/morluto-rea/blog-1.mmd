@@ -1,0 +1,5 @@
+flowchart TD
+A[向 Agent 提出具体问题] --> B[Agent 通过 MCP 调用 REA]
+B --> C[REA 检查本地目标并追踪代码]
+C --> D[返回代码、引用与未知项]
+D --> E[Agent 解释、实现并测试]
