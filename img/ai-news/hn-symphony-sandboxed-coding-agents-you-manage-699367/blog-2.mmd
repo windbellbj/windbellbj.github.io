@@ -1,0 +1,8 @@
+flowchart LR
+A[安装 git 并登录 Agent] --> B[运行 uvx symphony-agent]
+B --> C[打开页面 写工单]
+C --> D[点 Start 运行]
+D --> E[查看实时步骤]
+E --> F{Agent 提问?}
+F -- 是 --> G[卡片作答 恢复会话]
+F -- 否 --> H[完成]

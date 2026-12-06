@@ -1,0 +1,46 @@
+{
+  "blog_figures": [
+    {
+      "type": "mermaid",
+      "anchor": "核心概念",
+      "caption": "T3 Code 核心概念关系",
+      "mermaid": "graph TD\n  S[服务端 t3] --> T[线程 thread]\n  T --> P[Provider Agent]\n  T --> W[worktree]\n  P --> A[ACP Agent]\n  C[桌面/网页/手机] --> S"
+    },
+    {
+      "type": "card",
+      "anchor": "局限与风险",
+      "caption": "使用前需注意的四点",
+      "card": {
+        "heading": "局限与风险",
+        "points": [
+          "MIT 仅覆盖代码，不含商标品牌权利",
+          "必须自备并登录至少一个 Agent",
+          "隐私争议：账户 ID 上报与已修复说法并列",
+          "费用取决于你已有的 Agent 订阅"
+        ]
+      }
+    }
+  ],
+  "code_blocks": [],
+  "xhs": {
+    "product": "T3 Code",
+    "one_liner": "开源编码 Agent 控制中枢，桌面网页手机统一驱动",
+    "figures": [
+      {
+        "type": "mermaid",
+        "heading": "一个服务端多端同源",
+        "mermaid": "graph LR\n  S[服务端 t3] --> D[桌面端]\n  S --> W[网页端]\n  S --> M[手机端]\n  S --> T[线程列表]"
+      },
+      {
+        "type": "card",
+        "heading": "适用场景",
+        "points": [
+          "Claude Code 与 Codex 同界面切换",
+          "Windows 写代码，手机审批操作",
+          "多台开发机统一管理 Agent 会话",
+          "每个任务独立 worktree 审阅后提交"
+        ]
+      }
+    ]
+  }
+}

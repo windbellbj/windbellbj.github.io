@@ -1,0 +1,8 @@
+flowchart LR
+  A[Agent 会话] -->|"/draftmux 交接"| B[生成初稿]
+  B --> C[编辑 Markdown]
+  C --> D[目标平台实时预览]
+  C --> E[选区局部改写]
+  C --> F[与草稿 Agent 对话]
+  F --> C
+  D --> G[复制或交回]

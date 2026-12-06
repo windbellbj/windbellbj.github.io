@@ -1,0 +1,52 @@
+{
+  "blog_figures": [
+    {
+      "type": "mermaid",
+      "anchor": "它解决什么问题",
+      "caption": "Draftmux 打磨草稿的流程",
+      "mermaid": "flowchart LR\n  A[Agent 会话] -->|/draftmux 交接| B[生成初稿]\n  B --> C[编辑 Markdown]\n  C --> D[目标平台实时预览]\n  C --> E[选区局部改写]\n  C --> F[与草稿 Agent 对话]\n  F --> C\n  D --> G[复制或交回]"
+    },
+    {
+      "type": "card",
+      "anchor": "社区怎么评价（HN 236 points）",
+      "caption": "HN 社区评价要点",
+      "card": {
+        "heading": "社区评价：人在回路",
+        "points": [
+          "支持方：作者终究得自己读",
+          "怀疑方：打磨不够，仍见 AI 痕迹",
+          "痛点：没动力逐条审每个字符串",
+          "替代：可标注 HTML 或 SmallDocs"
+        ]
+      }
+    }
+  ],
+  "code_blocks": [
+    {
+      "anchor": "平台与安装",
+      "language": "powershell",
+      "content": "curl -fsSL https://raw.githubusercontent.com/raine/draftmux/main/install.sh | sh"
+    }
+  ],
+  "xhs": {
+    "product": "Draftmux",
+    "one_liner": "让 Agent 写出的文案在发出前被人类打磨的桌面编辑器",
+    "figures": [
+      {
+        "type": "mermaid",
+        "heading": "Draftmux 打磨流程",
+        "mermaid": "flowchart LR\n  A[Agent 会话] -->|/draftmux 交接| B[生成初稿]\n  B --> C[编辑 Markdown]\n  C --> D[目标平台实时预览]\n  C --> E[选区局部改写]\n  C --> F[与草稿 Agent 对话]\n  F --> C\n  D --> G[复制或交回]"
+      },
+      {
+        "type": "card",
+        "heading": "HN 社区怎么看",
+        "points": [
+          "支持方：作者终究得自己读",
+          "怀疑方：打磨不够，仍见 AI 痕迹",
+          "痛点：没动力逐条审每个字符串",
+          "替代：可标注 HTML 或 SmallDocs"
+        ]
+      }
+    ]
+  }
+}

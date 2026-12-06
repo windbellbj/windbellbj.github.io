@@ -1,0 +1,6 @@
+graph TD
+  S[服务端 t3] --> T[线程 thread]
+  T --> P[Provider Agent]
+  T --> W[worktree]
+  P --> A[ACP Agent]
+  C[桌面/网页/手机] --> S

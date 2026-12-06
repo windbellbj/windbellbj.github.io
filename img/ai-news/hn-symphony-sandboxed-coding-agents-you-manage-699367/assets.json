@@ -1,0 +1,56 @@
+{
+  "blog_figures": [
+    {
+      "type": "card",
+      "anchor": "它是什么",
+      "caption": "Symphony 核心特性",
+      "card": {
+        "heading": "Symphony 关键事实",
+        "points": [
+          "无数据库、无云服务，工单即 JSON 文件",
+          "每轮在 bubblewrap 沙箱中运行，隔离密钥",
+          "多轮可并行，各自克隆仓库与分支",
+          "问题以卡片呈现，回复恢复同一会话"
+        ]
+      }
+    },
+    {
+      "type": "mermaid",
+      "anchor": "怎么开始试用",
+      "caption": "试用流程",
+      "mermaid": "flowchart LR\nA[安装 git 并登录 Agent] --> B[运行 uvx symphony-agent]\nB --> C[打开页面 写工单]\nC --> D[点 Start 运行]\nD --> E[查看实时步骤]\nE --> F{Agent 提问?}\nF -- 是 --> G[卡片作答 恢复会话]\nF -- 否 --> H[完成]"
+    }
+  ],
+  "code_blocks": [
+    {
+      "anchor": "怎么开始试用",
+      "language": "powershell",
+      "content": "uvx symphony-agent"
+    }
+  ],
+  "xhs": {
+    "product": "Symphony",
+    "one_liner": "一个跑在本机的 Python 守护进程，把「写工单 → 沙箱里跑编码 Agent → 回来答问题」变成异步…",
+    "figures": [
+      {
+        "type": "card",
+        "heading": "为什么值得试",
+        "points": [
+          "打断只在需要时发生，问题以卡片出现",
+          "并行不互相污染，每轮独立克隆与分支",
+          "桌面开始、手机收尾，草稿服务端保存"
+        ]
+      },
+      {
+        "type": "card",
+        "heading": "Windows 视角提醒",
+        "points": [
+          "依赖 bubblewrap 沙箱，官方未公开说明 Windows 替代方案",
+          "支持的 Agent 未提及 Trae Work",
+          "独立守护进程 + 自带 Web UI，不是 IDE 插件",
+          "Windows + Trae Work 场景暂无直接落地路径"
+        ]
+      }
+    ]
+  }
+}
