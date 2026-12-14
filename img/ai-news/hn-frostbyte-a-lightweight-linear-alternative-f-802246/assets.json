@@ -1,0 +1,46 @@
+{
+  "blog_figures": [
+    {
+      "type": "card",
+      "anchor": "它是什么",
+      "caption": "Frostbyte 核心模块",
+      "card": {
+        "heading": "Frostbyte 核心模块",
+        "points": [
+          "Tasks：把想法变成更详细的计划",
+          "Signals：收集用户反馈",
+          "Releases：按版本规划工作",
+          "Your agent：给 Claude Code、Codex、Cursor 等一个共…"
+        ]
+      }
+    },
+    {
+      "type": "mermaid",
+      "anchor": "怎么开始试用",
+      "caption": "试用流程",
+      "mermaid": "flowchart TD\nA[打开项目页] --> B[免账号点击示例项目]\nB --> C[注册：Google 或 GitHub 一键登录]\nC --> D[免费版：1 个项目、250 个任务]\nD --> E[通过 MCP 连接 Agent]\nE --> F[可选：开启 GitHub 关联 PR/issue]"
+    }
+  ],
+  "code_blocks": [],
+  "xhs": {
+    "product": "Frostbyte",
+    "one_liner": "面向「人 + 编码 Agent」的轻量项目计划与反馈追踪工具",
+    "figures": [
+      {
+        "type": "card",
+        "heading": "Frostbyte 核心模块",
+        "points": [
+          "Tasks：把想法变成更详细的计划",
+          "Signals：收集用户反馈",
+          "Releases：按版本规划工作",
+          "Your agent：给 Claude Code、Codex、Cursor 等一个共同的计划来源"
+        ]
+      },
+      {
+        "type": "mermaid",
+        "heading": "试用流程",
+        "mermaid": "flowchart TD\nA[打开项目页] --> B[免账号点击示例项目]\nB --> C[注册：Google 或 GitHub 一键登录]\nC --> D[免费版：1 个项目、250 个任务]\nD --> E[通过 MCP 连接 Agent]\nE --> F[可选：开启 GitHub 关联 PR/issue]"
+      }
+    ]
+  }
+}

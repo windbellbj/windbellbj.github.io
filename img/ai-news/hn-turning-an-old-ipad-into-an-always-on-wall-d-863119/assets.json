@@ -1,0 +1,45 @@
+{
+  "blog_figures": [
+    {
+      "type": "card",
+      "anchor": "为什么老 iPad 需要「另一种网页」",
+      "caption": "老设备适配的三个痛点与对策",
+      "card": {
+        "heading": "Safari 12 上的三重障碍",
+        "points": [
+          "JS 引擎不认新语法，module script 加载不友好",
+          "CSS 老旧，flexbox 的 gap 不生效",
+          "A7 + 1 GB RAM，重渲染易发热重载"
+        ]
+      }
+    },
+    {
+      "type": "mermaid",
+      "anchor": "仪表盘上有什么",
+      "caption": "六张轮播幻灯片",
+      "mermaid": "flowchart LR\nA[天气与世界时钟] --> B[股票自选]\nB --> C[日历]\nC --> D[实时世界地图与汇率]\nD --> E[头条 RSS 与二维码]\nE --> F[相框]"
+    }
+  ],
+  "code_blocks": [],
+  "xhs": {
+    "product": "Glance 老 iPad 墙面仪…",
+    "one_liner": "把闲置老 iPad 变成 24 小时常亮墙面仪表盘",
+    "figures": [
+      {
+        "type": "card",
+        "heading": "老设备适配取舍",
+        "points": [
+          "Preact 编译成 ES5 包，约 127 KB",
+          "Safari 12 安全的 CSS",
+          "Static 模式让 A7 保持凉快",
+          "离线缓存 + 凌晨 3:30 静默刷新"
+        ]
+      },
+      {
+        "type": "mermaid",
+        "heading": "六张轮播幻灯片",
+        "mermaid": "flowchart LR\nA[天气与世界时钟] --> B[股票自选]\nB --> C[日历]\nC --> D[世界地图与汇率]\nD --> E[头条 RSS]\nE --> F[相框]"
+      }
+    ]
+  }
+}
