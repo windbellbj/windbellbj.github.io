@@ -1,0 +1,45 @@
+{
+  "blog_figures": [
+    {
+      "type": "mermaid",
+      "anchor": "核心概念与工作原理",
+      "caption": "多智能体流水线生成知识图谱",
+      "mermaid": "flowchart LR\n  A[\"/understand\"] --> B[\"多智能体扫描\"]\n  B --> C[\"抽取文件/函数/类/依赖\"]\n  C --> D[\"构建知识图谱\"]\n  D --> E[\".ua/knowledge-graph.json\"]\n  D --> F[\"增量更新变更文件\"]\n  D --> G[\"多平台斜杠命令调用\"]"
+    },
+    {
+      "type": "card",
+      "anchor": "快速上手",
+      "caption": "上手关键命令",
+      "card": {
+        "heading": "快速上手命令",
+        "points": [
+          "/understand 生成知识图谱",
+          "/understand --language zh 中文输出",
+          "/understand-dashboard 打开仪表盘",
+          "/understand-chat 就代码库提问"
+        ]
+      }
+    }
+  ],
+  "code_blocks": [],
+  "xhs": {
+    "product": "Understand Anythi…",
+    "one_liner": "把任意代码库变成可交互知识图谱的 AI 编程插件",
+    "figures": [
+      {
+        "type": "mermaid",
+        "heading": "多智能体流水线",
+        "mermaid": "flowchart LR\n  A[\"/understand\"] --> B[\"多智能体扫描\"]\n  B --> C[\"抽取文件/函数/类/依赖\"]\n  C --> D[\"构建知识图谱\"]\n  D --> E[\".ua/knowledge-graph.json\"]\n  D --> F[\"增量更新变更文件\"]"
+      },
+      {
+        "type": "card",
+        "heading": "核心能力",
+        "points": [
+          "交互式结构图",
+          "业务领域视图",
+          "变更影响分析"
+        ]
+      }
+    ]
+  }
+}

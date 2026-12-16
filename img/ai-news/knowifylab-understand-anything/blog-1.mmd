@@ -1,0 +1,7 @@
+flowchart LR
+  A["/understand"] --> B["多智能体扫描"]
+  B --> C["抽取文件/函数/类/依赖"]
+  C --> D["构建知识图谱"]
+  D --> E[".ua/knowledge-graph.json"]
+  D --> F["增量更新变更文件"]
+  D --> G["多平台斜杠命令调用"]
