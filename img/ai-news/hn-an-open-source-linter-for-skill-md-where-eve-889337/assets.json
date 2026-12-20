@@ -1,0 +1,65 @@
+{
+  "blog_figures": [
+    {
+      "type": "card",
+      "anchor": "为什么值得试",
+      "caption": "4000+ 热门 skill 的检查结果",
+      "card": {
+        "heading": "实测暴露的两类问题",
+        "points": [
+          "1000+ 个 skill 从没说明何时该用",
+          "100+ 个 skill 把下载内容管道进 shell",
+          "前者让模型不知该不该调用",
+          "后者是实打实的安全隐患"
+        ]
+      }
+    },
+    {
+      "type": "card",
+      "anchor": "怎么开始试用",
+      "caption": "四种上手方式",
+      "card": {
+        "heading": "怎么开始试用",
+        "points": [
+          "检查单个 skill 文件夹",
+          "一次检查本机已安装全部 skill",
+          "常用选项控制格式与阈值",
+          "浏览器里逐条查看规则及出处"
+        ]
+      }
+    }
+  ],
+  "code_blocks": [
+    {
+      "anchor": "怎么开始试用",
+      "language": "powershell",
+      "content": "npx -p @skillland/validator skillland check ./my-skill\nnpx -p @skillland/validator skillland check --installed"
+    }
+  ],
+  "xhs": {
+    "product": "Skill Validator",
+    "one_liner": "一个 MIT 许可的 SKILL.md 检查器，每条规则都逐字引用官方文档",
+    "figures": [
+      {
+        "type": "card",
+        "heading": "实测暴露的两类问题",
+        "points": [
+          "1000+ 个 skill 从没说明何时该用",
+          "100+ 个 skill 把下载内容管道进 shell",
+          "前者让模型不知该不该调用",
+          "后者是实打实的安全隐患"
+        ]
+      },
+      {
+        "type": "card",
+        "heading": "怎么开始试用",
+        "points": [
+          "检查单个 skill 文件夹",
+          "一次检查本机已安装全部 skill",
+          "常用选项控制格式与阈值",
+          "浏览器里逐条查看规则及出处"
+        ]
+      }
+    ]
+  }
+}

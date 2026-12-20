@@ -1,0 +1,15 @@
+{
+  "title": "并行跑 Agent 总失控？这套插件能救",
+  "body": "并行开几个编码 Agent，会话列表一多就不知道谁在等你。\n\n最近看到一套 DeepSeek Harness 插件集，定位就是管住并行 Agent 的混乱。\n\n🎯 它解决什么痛点\n会话膨胀、分不清哪个 Agent 在等你、长会话上下文越滚越大、例行步骤每次重讲。\n\n⚡️ 核心能力\n看板负责规划任务，侧边栏只显示运行中和待处理的会话。\n会话交接用一份简报把长会话续到新会话里。\nYAML 工作流把多步骤例行流程固化成文件，重复动作不用再讲。\nGit 审阅不离开会话就能看提交，还能把行引用回传给 Agent。\n\n🧩 适合谁\n愿意在 DSH 里并行跑多个 Agent 的人。它不绑定语言，Java 后端也能用。\n\n⚠️ 上手门槛\n它是 DeepSeek Harness 的插件，不是 Trae Work 插件。\n你在 Windows 上用 Trae Work 写 Spring 项目，不能直接装进去。\n想试得先跑起 DSH 这个运行壳，属于额外成本。\n\n✅ 值不值得试\n如果你日常只用 Trae Work，可以跳过。\n但看板式规划、会话交接简报、YAML 固化流程这三个思路，值得借鉴，用提示词和文件也能手动模拟。\n项目是 MIT 许可，费用上没门槛，门槛在环境。\n\n完整版图文教程在我主页。",
+  "tags": [
+    "#AI编程",
+    "#AI工具",
+    "#DeepSeek",
+    "#Agent工作流",
+    "#程序员效率"
+  ],
+  "category": "harness",
+  "category_name": "Agent Harness",
+  "slug": "hn-my-deepseek-harness-plugins-kanban-handoff-s-943885",
+  "date": "2026-12-21"
+}

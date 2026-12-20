@@ -1,0 +1,46 @@
+{
+  "blog_figures": [
+    {
+      "type": "card",
+      "anchor": "它是什么",
+      "caption": "插件集核心能力",
+      "card": {
+        "heading": "DSH 插件集能力",
+        "points": [
+          "看板：规划任务，侧边栏只列运行中与待处理会话",
+          "会话工作区：文件、审阅和相关会话堆叠呈现",
+          "Git 审阅：不离开会话审阅提交并回传行引用",
+          "会话交接：用简报把长会话续到新会话"
+        ]
+      }
+    },
+    {
+      "type": "mermaid",
+      "anchor": "怎么开始试用",
+      "caption": "试用路径",
+      "mermaid": "flowchart TD\nA[打开项目页] --> B[进入 Install 查看安装方式]\nB --> C[确认已有 DSH 环境]\nC --> D[试看板与 Sidecar 卡片]\nD --> E[试会话交接与 YAML 工作流]\nE --> F[遇到问题看 FAQ 或提 issue]"
+    }
+  ],
+  "code_blocks": [],
+  "xhs": {
+    "product": "DeepSeek Harness …",
+    "one_liner": "让多个编码 Agent 并行跑起来时，任务、会话、审阅和例行流程都有地方管。",
+    "figures": [
+      {
+        "type": "card",
+        "heading": "并行 Agent 管理思路",
+        "points": [
+          "看板负责规划任务",
+          "侧边栏负责过滤噪音",
+          "交接负责续命",
+          "YAML 工作流固化重复动作"
+        ]
+      },
+      {
+        "type": "mermaid",
+        "heading": "试用路径",
+        "mermaid": "flowchart TD\nA[打开项目页] --> B[进入 Install 查看安装方式]\nB --> C[确认已有 DSH 环境]\nC --> D[试看板与 Sidecar 卡片]\nD --> E[试会话交接与 YAML 工作流]\nE --> F[遇到问题看 FAQ 或提 issue]"
+      }
+    ]
+  }
+}

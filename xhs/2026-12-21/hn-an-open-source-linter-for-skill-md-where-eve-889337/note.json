@@ -1,0 +1,15 @@
+{
+  "title": "写Agent Skill总踩坑？这个检查",
+  "body": "写 Agent Skill 最怕的不是写不出来，而是模型根本不知道该不该调用它。\n\n最近看到一个 MIT 许可的 SKILL.md 检查器，专门解决这个问题。\n\n🎯 它解决什么痛点\nAgent Skill 的格式很松，基本没有东西在检查它们。作者拿它跑了 4000+ 个热门 skill，发现 1000+ 个从没说明「什么时候该用它」，还有 100+ 个把下载内容直接管道进 shell。\n\n前者让模型不知道何时触发，后者是实打实的安全隐患。\n\n🧩 核心能力\n它覆盖 Claude Code、Codex、Cursor 等遵循 Agent Skills 规范的工具，共 61 条规则。\n\n和普通 linter 不同的是，每条规则都逐字引用它依据的官方指导，包括 Agent Skills 规范、Anthropic 与 OpenAI 文档、OWASP Agentic Skills Top 10 等。\n\n如果某个数字阈值文档里没写死，规则会明确标注这是作者自己的判断，不会假装是官方要求。\n\n✅ 适合谁\n如果你在维护自己的 Skill 包，比如把团队的 Spring 规范、代码审查清单、接口约定写成 SKILL.md，这个工具能在提交前把格式、触发条件、安全写法的问题挑出来。\n\n⚠️ 注意边界\n它检查的是 Skill 文件本身的质量，不参与 Java 代码生成、编译或调试。如果你目前不写 Skill，可以跳过。\n\n上手门槛很低，命令行直接跑，也支持一次检查本机已安装的全部 skill，还能输出 JSON 或 GitHub 注释格式，方便接进 CI。费用方面是 MIT 许可，免费使用。\n\n值不值得试？如果你正在写 Agent Skill，值得花十分钟跑一遍，尤其能帮你发现「触发条件没写清楚」这种隐蔽问题。\n\n完整版图文教程在我主页。",
+  "tags": [
+    "#AI编程",
+    "#AgentSkill",
+    "#ClaudeCode",
+    "#代码审查",
+    "#开发效率"
+  ],
+  "category": "skill",
+  "category_name": "AI技能",
+  "slug": "hn-an-open-source-linter-for-skill-md-where-eve-889337",
+  "date": "2026-12-21"
+}
