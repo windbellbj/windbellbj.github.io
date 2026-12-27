@@ -1,0 +1,52 @@
+{
+  "blog_figures": [
+    {
+      "type": "mermaid",
+      "anchor": "解决什么问题",
+      "caption": "拒答识别与切换重跑流程",
+      "mermaid": "flowchart TD\nA[模型回复] --> B{安全停止?}\nB -->|是| D[计入拒答]\nB -->|否| C[正则标记疑似拒答]\nC --> E[便宜模型确认]\nE -->|确认| D\nE -->|否| F[正常回答]\nD --> G[询问重试模型]\nG --> H[丢弃拒答内容]\nH --> I[新模型重跑]\nI --> J{再被拒?}\nJ -->|是| G\nJ -->|否| K[留在新模型]"
+    },
+    {
+      "type": "card",
+      "anchor": "社区怎么评价",
+      "caption": "社区讨论的几种观点",
+      "card": {
+        "heading": "社区讨论的几种观点",
+        "points": [
+          "别给卖拒答 token 的厂商付钱",
+          "直接用不会拒答的模型不就行了",
+          "拒答其实是最好的结果",
+          "分类器是另一个模型，主 Agent 在猜原因"
+        ]
+      }
+    }
+  ],
+  "code_blocks": [
+    {
+      "anchor": "怎么开始试用",
+      "language": "powershell",
+      "content": "pi install git:github.com/day50-dev/unrefuse\nopencode plugin add github:day50-dev/unrefuse\nclaude plugin install unrefuse --marketplace day50-dev/unrefuse"
+    }
+  ],
+  "xhs": {
+    "product": "unrefuse",
+    "one_liner": "模型拒答时自动切换的编码 Agent 插件",
+    "figures": [
+      {
+        "type": "mermaid",
+        "heading": "拒答后怎么切换",
+        "mermaid": "flowchart TD\nA[模型回复] --> B{安全停止?}\nB -->|是| D[计入拒答]\nB -->|否| C[正则标记疑似拒答]\nC --> E[便宜模型确认]\nE -->|确认| D\nD --> G[询问重试模型]\nG --> H[丢弃拒答内容]\nH --> I[新模型重跑]\nI --> J{再被拒?}\nJ -->|是| G\nJ -->|否| K[留在新模型]"
+      },
+      {
+        "type": "card",
+        "heading": "试用前要知道",
+        "points": [
+          "支持 pi、opencode、Claude Code",
+          "不包含 Trae Work",
+          "请求会被发到另一家公司",
+          "Claude Code 路径换模型后不带工具"
+        ]
+      }
+    ]
+  }
+}
