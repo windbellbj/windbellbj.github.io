@@ -1,0 +1,52 @@
+{
+  "blog_figures": [
+    {
+      "type": "card",
+      "anchor": "为什么值得试",
+      "caption": "Chorus Review 的五个要点",
+      "card": {
+        "heading": "为什么值得试",
+        "points": [
+          "多层级评审：从运行中的应用下钻到代码",
+          "评论叠加：预览、架构图、规格、走查均可评论",
+          "验证证据前置：测试、预览、性能剖析先看再批",
+          "面向 AI 工程：spec、架构、预览与代码并排"
+        ]
+      }
+    },
+    {
+      "type": "mermaid",
+      "anchor": "它是什么",
+      "caption": "变更请求的多模态评审层级",
+      "mermaid": "flowchart TD\n  A[变更请求] --> B[实时预览]\n  A --> C[用户旅程图]\n  A --> D[架构图]\n  A --> E[代码走查]\n  B --> F[按需下钻到代码]\n  C --> F\n  D --> F\n  E --> F\n  F --> G[评审者评论]\n  G --> H[反馈交给人和 Agent]"
+    }
+  ],
+  "code_blocks": [
+    {
+      "anchor": "怎么开始试用",
+      "language": "powershell",
+      "content": "codex mcp add chorus --url https://buildwithchorus.com/api/mcp"
+    }
+  ],
+  "xhs": {
+    "product": "Chorus Review",
+    "one_liner": "给 AI 写的代码做多模态评审的变更评审界面",
+    "figures": [
+      {
+        "type": "mermaid",
+        "heading": "评审层级怎么下钻",
+        "mermaid": "flowchart TD\n  A[变更请求] --> B[实时预览]\n  A --> C[用户旅程图]\n  A --> D[架构图]\n  A --> E[代码走查]\n  B --> F[按需下钻到代码]\n  C --> F\n  D --> F\n  E --> F\n  F --> G[评审者评论]\n  G --> H[反馈交给人和 Agent]"
+      },
+      {
+        "type": "card",
+        "heading": "值得关注的要点",
+        "points": [
+          "多层级评审：从应用到代码按需下钻",
+          "评论叠加：参考物上都能评论",
+          "验证证据前置：先看证据再批准",
+          "接入现有工具：页面提供 MCP 方式"
+        ]
+      }
+    ]
+  }
+}
